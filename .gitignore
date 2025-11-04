@@ -1,0 +1,42 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+
+# Env
+.env
+.env.*
+
+# Logs
+*.log
+logs/
+
+# Coverage / test
+coverage/
+.jest/
+
+# Editor/OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Build artifacts
+.dist/
+build/
+.tmp/
+
+# Docker
+.cache/
+.docker/
+
+# Postman local exports
+.postman/
+
+# Misc
+*.swp
+*.swo
+

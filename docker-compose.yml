@@ -1,0 +1,18 @@
+version: "3.9"
+services:
+  api:
+    build: .
+    container_name: hyperliquid-pnl-api
+    ports:
+      - "3000:3000"
+    environment:
+      - PORT=3000
+      - HYPERLIQUID_INFO_URL=${HYPERLIQUID_INFO_URL:-https://api.hyperliquid.xyz/info}
+      - HL_TIMEOUT_MS=${HL_TIMEOUT_MS:-20000}
+      - HL_RETRY_ATTEMPTS=${HL_RETRY_ATTEMPTS:-3}
+      - HL_RETRY_BASE_MS=${HL_RETRY_BASE_MS:-400}
+    env_file:
+      - .env
+    restart: unless-stopped
+
+

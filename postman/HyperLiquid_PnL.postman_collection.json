@@ -1,0 +1,57 @@
+{
+  "info": {
+    "name": "HyperLiquid Wallet Daily PnL API",
+    "_postman_id": "b6b3f0c8-9a1a-4a03-8bd1-9b3c7f2b6b1f",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Get Daily PnL",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/hyperliquid/{{wallet}}/pnl?start={{start}}&end={{end}}"
+      }
+    },
+    {
+      "name": "Get Raw Activity (Debug)",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/hyperliquid/{{wallet}}/debug/raw?start={{start}}&end={{end}}"
+      }
+    },
+    {
+      "name": "Examples: Leaderboard Wallets",
+      "item": [
+        {
+          "name": "Wallet #1 - Daily PnL",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/hyperliquid/0x5b5d51203a0f9079f8aeb098a6523a13f298c060/pnl?start=2025-11-04&end=2025-11-04"
+          }
+        },
+        {
+          "name": "Wallet #2 - Daily PnL",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/hyperliquid/0xb83de012dba672c76a7dbbbf3e459cb59d7d6e36/pnl?start=2025-11-04&end=2025-11-04"
+          }
+        },
+        {
+          "name": "Wallet #3 - Daily PnL",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/hyperliquid/0x9eec98d048d06d9cd75318fffa3f3960e081daab/pnl?start=2025-11-04&end=2025-11-04"
+          }
+        }
+      ]
+    }
+  ],
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:3000", "type": "string" },
+    { "key": "wallet", "value": "0xb83de012dba672c76a7dbbbf3e459cb59d7d6e36", "type": "string" },
+    { "key": "start", "value": "2025-11-04", "type": "string" },
+    { "key": "end", "value": "2025-11-04", "type": "string" }
+  ]
+}
+
+
